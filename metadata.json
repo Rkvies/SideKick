@@ -1,0 +1,6 @@
+{
+  "name": "Mini-Companion",
+  "description": "A miniature, sentient digital desktop assistant inspired by Pixar WALL-E & EVE, featuring adaptive mood eyes, pomodoro focus session, task awareness, and Gemini AI interaction.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
